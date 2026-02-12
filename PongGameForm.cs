@@ -18,12 +18,20 @@ namespace Pong_Game_C_
         public PongGameForm()
         {
             InitializeComponent();
+            this.Resize += PongGameForm_Resize;
         }
 
         private void Form1_Load(object sender, EventArgs e)
         {
+            // Initialize positions based on window size
+            ResetBallPosition();
+            PositionPaddles();
+        }
 
-
+        private void PongGameForm_Resize(object sender, EventArgs e)
+        {
+            // Reposition elements when window resizes
+            PositionPaddles();
         }
 
         private void pictureBox1_Click(object sender, EventArgs e)
@@ -36,6 +44,24 @@ namespace Pong_Game_C_
 
         }
 
+        private void ResetBallPosition()
+        {
+            // Center the ball
+            ball.Left = this.ClientSize.Width / 2 - ball.Width / 2;
+            ball.Top = this.ClientSize.Height / 2 - ball.Height / 2;
+        }
+
+        private void PositionPaddles()
+        {
+            // Player paddle on left (5% from edge)
+            player.Left = (int)(this.ClientSize.Width * 0.05);
+            player.Top = this.ClientSize.Height / 2 - player.Height / 2;
+
+            // Computer paddle on right (95% from edge)
+            computer.Left = (int)(this.ClientSize.Width * 0.95) - computer.Width;
+            computer.Top = this.ClientSize.Height / 2 - computer.Height / 2;
+        }
+
         private void GameTimerEvent(object sender, EventArgs e)
         {
             ball.Top -= ballYSpeed;
@@ -43,37 +69,42 @@ namespace Pong_Game_C_
 
             this.Text = "Player Score: " + playerScore + " -- Computer Score: " + computerScore;
 
+            // Wall collision
             if (ball.Top < 0 || ball.Bottom > this.ClientSize.Height)
             {
                 ballYSpeed = -ballYSpeed;
             }
+            // Scoring - left side (player missed)
             if (ball.Left < -2)
             {
-                ball.Left = 300;
+                ResetBallPosition();
                 ballXSpeed = -ballXSpeed;
                 computerScore++;
             }
+            // Scoring - right side (computer missed)
             if (ball.Right > this.ClientSize.Width + 2)
             {
-                ball.Left = 300;
+                ResetBallPosition();
                 ballXSpeed = -ballXSpeed;
                 playerScore++;
             }
-
+            // Computer boundary check
             if (computer.Top <= 1)
             {
                 computer.Top = 0;
             }
-            else if (computer.Bottom >= this.ClientSize.Height )
+            else if (computer.Bottom >= this.ClientSize.Height)
             {
                 computer.Top = this.ClientSize.Height - computer.Height;
             }
+            // Computer - use dynamic center point
+            int screenCenter = this.ClientSize.Width / 2;
 
-            if (ball.Top < computer.Top + (computer.Height / 2) && ball.Left > 300)
+            if (ball.Top < computer.Top + (computer.Height / 2) && ball.Left > screenCenter)
             {
                 computer.Top -= speed;
             }
-            if (ball.Top > computer.Top + (computer.Height / 2) && ball.Left > 300)
+            if (ball.Top > computer.Top + (computer.Height / 2) && ball.Left > screenCenter)
             {
                 computer.Top += speed;
             }
@@ -96,6 +127,7 @@ namespace Pong_Game_C_
                 player.Top -= playerSpeed;
             }
 
+            // Dynamic collision offsets
             CheckCollision(ball, player, player.Right + 5);
             CheckCollision(ball, computer, computer.Left - 35);
 
@@ -146,6 +178,8 @@ namespace Pong_Game_C_
             playerScore = 0;
             ballXSpeed = ballYSpeed = 4;
             computerSpeedChange = 50;
+            ResetBallPosition(); // Use dynamic reset
+            PositionPaddles();   // Reset paddle positions
             GameTimer.Start();
         }
     }

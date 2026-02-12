@@ -1,14 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\ADAM\\source\\repos\\Pong Game C#\\",
+  "WorkspaceRootPath": "C:\\Users\\ADAM\\OneDrive\\Documents\\Projects\\pong-c-sharp\\pong-c-sharp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F25B24EF-A9BB-4A09-AE95-92338387F91C}|Pong Game C#.csproj|c:\\users\\adam\\source\\repos\\pong game c#\\ponggameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F25B24EF-A9BB-4A09-AE95-92338387F91C}|Pong Game C#.csproj|solutionrelative:ponggameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{088E7E28-6B7C-493A-4DB4-6C281E2F12AD}|Pong Game C#.csproj|c:\\users\\adam\\onedrive\\documents\\projects\\pong-c-sharp\\pong-c-sharp\\ponggameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{088E7E28-6B7C-493A-4DB4-6C281E2F12AD}|Pong Game C#.csproj|solutionrelative:ponggameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F25B24EF-A9BB-4A09-AE95-92338387F91C}|Pong Game C#.csproj|c:\\users\\adam\\source\\repos\\pong game c#\\ponggameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{F25B24EF-A9BB-4A09-AE95-92338387F91C}|Pong Game C#.csproj|solutionrelative:ponggameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{088E7E28-6B7C-493A-4DB4-6C281E2F12AD}|Pong Game C#.csproj|c:\\users\\adam\\onedrive\\documents\\projects\\pong-c-sharp\\pong-c-sharp\\ponggameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{088E7E28-6B7C-493A-4DB4-6C281E2F12AD}|Pong Game C#.csproj|solutionrelative:ponggameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -17,33 +17,37 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 69,
-          "SelectedChildIndex": 0,
+          "DockedWidth": 331,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "PongGameForm.cs",
-              "DocumentMoniker": "C:\\Users\\ADAM\\source\\repos\\Pong Game C#\\PongGameForm.cs",
+              "Title": "PongGameForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADAM\\OneDrive\\Documents\\Projects\\pong-c-sharp\\pong-c-sharp\\PongGameForm.cs",
               "RelativeDocumentMoniker": "PongGameForm.cs",
-              "ToolTip": "C:\\Users\\ADAM\\source\\repos\\Pong Game C#\\PongGameForm.cs*",
-              "RelativeToolTip": "PongGameForm.cs*",
-              "ViewState": "AgIAABkAAAAAAAAAAAAnwDcAAAA3AAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\ADAM\\OneDrive\\Documents\\Projects\\pong-c-sharp\\pong-c-sharp\\PongGameForm.cs [Design]",
+              "RelativeToolTip": "PongGameForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-11T21:08:04.788Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-12T16:46:11.806Z",
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "PongGameForm.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\ADAM\\source\\repos\\Pong Game C#\\PongGameForm.cs",
+              "Title": "PongGameForm.cs",
+              "DocumentMoniker": "C:\\Users\\ADAM\\OneDrive\\Documents\\Projects\\pong-c-sharp\\pong-c-sharp\\PongGameForm.cs",
               "RelativeDocumentMoniker": "PongGameForm.cs",
-              "ToolTip": "C:\\Users\\ADAM\\source\\repos\\Pong Game C#\\PongGameForm.cs [Design]*",
-              "RelativeToolTip": "PongGameForm.cs [Design]*",
+              "ToolTip": "C:\\Users\\ADAM\\OneDrive\\Documents\\Projects\\pong-c-sharp\\pong-c-sharp\\PongGameForm.cs",
+              "RelativeToolTip": "PongGameForm.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAowLYAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-11T21:35:29.464Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-02-11T21:08:04.788Z",
+              "EditorCaption": ""
             }
           ]
         }
